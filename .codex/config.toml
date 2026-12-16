@@ -1,0 +1,5 @@
+# Codex のプロジェクト設定（このリポジトリを「信頼する」と選んだときだけ読まれる）
+# on-request: 作業フォルダ外への書込みやネット接続など、必要なときに確認を求める
+approval_policy = "on-request"
+# workspace-write: 書込みはこのリポジトリ内だけに制限する
+sandbox_mode = "workspace-write"
