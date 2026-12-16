@@ -8,7 +8,8 @@ load_dotenv()
 
 MODEL = "gemini-3.5-flash"
 
-_client =genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+_client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+
 
 def ask(system: str, message: str) -> str:
     """指示(system)と発言(message)を渡し、返事の文章を返す。"""

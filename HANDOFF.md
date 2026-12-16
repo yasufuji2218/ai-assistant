@@ -62,7 +62,7 @@
 | `src/maid_agent/__init__.py` | 固定メッセージ `こんばんは` を `ask()` に渡して `print()` するだけ |
 | `src/maid_agent/llm.py` | `GEMINI_API_KEY` で `genai.Client` を作り `generate_content` を呼ぶ最小実装。`MODEL = "gemini-3.5-flash"` |
 | 対話ループ・コマンド | 未実装 |
-| テスト | 未確認（ないと思われる） |
+| テスト | `pytest` / `ruff` 導入済み。`tests/conftest.py` で実 API を遮断。`./scripts/check.sh` で一括チェック（2026-12-16） |
 | `README.md` | 空 |
 
 ### 現在のコードの注意点
