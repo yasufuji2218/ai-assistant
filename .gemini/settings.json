@@ -1,5 +1,18 @@
 {
   "context": {
     "fileName": ["AGENTS.md"]
+  },
+  "general": {
+    "defaultApprovalMode": "default"
+  },
+  "security": {
+    "disableYoloMode": true
+  },
+  "tools": {
+    "allowed": [
+      "run_shell_command(./scripts/check.sh)",
+      "run_shell_command(uv run pytest)",
+      "run_shell_command(uv run ruff)"
+    ]
   }
 }

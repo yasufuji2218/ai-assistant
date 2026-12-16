@@ -3,7 +3,10 @@
     "defaultMode": "default",
     "disableBypassPermissionsMode": "disable",
     "allow": [
-      "Bash(uv run pytest *)"
+      "Bash(./scripts/check.sh)",
+      "Bash(uv run pytest)",
+      "Bash(uv run pytest *)",
+      "Bash(uv run ruff *)"
     ],
     "ask": [
       "Bash(uv run maid-agent *)",
@@ -12,7 +15,8 @@
       "Bash(git push *)"
     ],
     "deny": [
-      "Read(.env)"
+      "Read(.env)",
+      "Read(.env.*)"
     ]
   }
 }
