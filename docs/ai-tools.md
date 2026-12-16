@@ -39,3 +39,20 @@ Antigravity は設定ファイルではなく、アプリの画面で設定し�
 3. 必要なら、許可ルールに `./scripts/check.sh` を追加する（チェック用コマンドだけ確認なしにしたい場合）。
 
 参考: [Antigravity Agent settings](https://antigravity.google/docs/agent-settings)
+
+## Codex による PR の自動レビュー
+
+PR を出すと、Codex が自動でレビューコメントを付けるようにします。
+レビューで重視する点は `AGENTS.md` の「Code Review Rules」に書いてあります。
+
+### 設定手順（人が行う）
+
+1. ChatGPT にログインした状態で Codex を開き、GitHub と連携して `ai-assistant` リポジトリへのアクセスを許可する。
+2. Codex の code review の設定画面で、Personal preferences の **Automatic review** をオンにし、Review trigger（レビューするタイミング）を選ぶ。
+3. 試しに PR を1つ出し、Codex のレビューコメントが付くことを確認する。
+
+- 自動レビューを使わず、PR に `@codex review` とコメントして手動で頼むこともできます。
+- Codex の利用枠（ChatGPT のプラン）を使います。Gemini API の無料枠とは別です。
+- 付いたレビューへの修正は、Claude Code などのツールに依頼します。
+
+参考: [Codex code review in GitHub](https://learn.chatgpt.com/docs/third-party/github)
