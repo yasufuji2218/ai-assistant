@@ -54,6 +54,7 @@
   - 書式の乱れは `uv run ruff check --fix . && uv run ruff format .` で自動修正できる。
 - チェックが通らないまま「完了」と報告しない。通らない理由が今回の変更と無関係なら、その根拠を書く。
 - テストを消す・飛ばす（skip）ことでチェックを通さない。
+- 同じチェックが PR ごとに GitHub Actions（`.github/workflows/check.yml`）でも自動実行される。PR のチェックが赤（失敗）なら、原因を直してから報告する。
 
 ## 秘密情報・外部操作・Git
 
