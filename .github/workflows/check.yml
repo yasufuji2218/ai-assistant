@@ -1,0 +1,23 @@
+# PR を出したとき・main に入ったときに、手元と同じチェック（scripts/check.sh）を GitHub 上で実行する。
+# API キーは渡さない（テストは API キーなし・通信なしで動く設計）。
+name: check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+      - name: 依存関係のインストール（uv.lock どおり）
+        run: uv sync --locked
+      - name: チェック（ruff・pytest）
+        run: ./scripts/check.sh
